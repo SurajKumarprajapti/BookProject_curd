@@ -17,6 +17,8 @@ import com.springboot.service.BookService;
 @Controller
 public class BookController {
 	
+	//Controller have CRUD Operations
+	
 	private BookService service;
 
 	public BookController(BookService service) {
